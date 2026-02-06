@@ -1,0 +1,58 @@
+:root {
+  --white: #fff;
+  --grey: #afafaf;
+  --blue: #1d99ff;
+}
+
+@font-face {
+  src: url('../fonts/MotivaSansLight.woff2') format("woff2");
+  font-family: 'Motiva';
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+    src: url('../fonts/MotivaSansMedium.woff2') format("woff2");
+    font-family: 'Motiva';
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    src: url('../fonts/MotivaSansRegular.woff2') format("woff2");
+    font-family: 'Motiva';
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  font-family: 'Motiva', sans-serif;
+  color: var(--grey);
+
+    user-select: none;
+}
+
+img {
+
+  max-width: 100%;
+}
+
+html {
+
+    background-color: #000;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
